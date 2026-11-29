@@ -160,11 +160,11 @@ if (blob.size === 0) {
               <tbody>
                 <tr>
                   <td className="border p-3">
-                    5876791340
+                    20200127618816
                   </td>
-                  <td className="border p-3">CBIN0283511</td>
-                  <td className="border p-3">Fashnear Technologies Private Limited</td>
-                  <td className="border p-3">Benglore City Branch</td>
+                  <td className="border p-3">BDBL0001057</td>
+                  <td className="border p-3">INDIRA NAGAR(CMH Road IndiraNagar II)</td>
+                  <td className="border p-3">Bandhan Bank</td>
                 </tr>
               </tbody>
             </table>

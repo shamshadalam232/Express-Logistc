@@ -39,8 +39,8 @@ export default function Footer() {
           <h2 className="font-semibold text-lg mb-3">Contact Us</h2>
           <ul className="space-y-2 text-gray-300">
             <li>Email: support@meeshopartner.co.in</li>
-            <li>Phone: +91 7586851964</li>
-            <li>Address:11th Floor, Wing - E, Helios Business Park, Kadubeesanahalli Village, Varthur Hobli, Outer Ring Road, Bellandur, Bangalore, Bangalore South, Karnataka, India, 560103</li>
+          
+            <li>Address:3rd Floor, Wing - E, Helios Business Park, Kadubeesanahalli Village, Varthur Hobli, Outer Ring Road, Bellandur, Bangalore, Bangalore South, Karnataka, India, 560103</li>
           </ul>
         </div>
       </div>
