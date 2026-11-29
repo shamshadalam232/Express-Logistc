@@ -162,7 +162,7 @@ if (blob.size === 0) {
                   <td className="border p-3">
                     20200127618816
                   </td>
-                  <td className="border p-3">BDBL0001057</td>
+                  <td className="border p-3">BDBL0001609</td>
                   <td className="border p-3">INDIRA NAGAR(CMH Road IndiraNagar II)</td>
                   <td className="border p-3">Bandhan Bank</td>
                 </tr>
